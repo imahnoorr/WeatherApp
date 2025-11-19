@@ -12,7 +12,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
 
-    const String apiKey = '632ecd6e941a4f255cb17e513ce04250';
+    const String apiKey = 'Your_api_kry_here';
 
     if (apiKey.isEmpty ) {
       return MaterialApp(
